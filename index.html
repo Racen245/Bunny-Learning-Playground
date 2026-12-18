@@ -811,6 +811,140 @@
       font-size: clamp(1.3rem, 4vw, 1.8rem);
       color: #ea580c;
     }
+
+    @media (max-height: 500px) and (orientation: landscape) {
+      .app-shell {
+        padding: 4px 8px;
+      }
+
+      .top-bar {
+        padding: 4px 10px;
+        border-radius: 14px;
+        gap: 6px;
+      }
+
+      .brand-bunny img,
+      .brand-bunny span {
+        width: 26px !important;
+        height: 26px !important;
+        font-size: 1.35rem !important;
+      }
+
+      .brand h1 {
+        font-size: 0.92rem;
+      }
+
+      .brand span,
+      #voiceSourceBadge {
+        display: none;
+      }
+
+      .icon-btn,
+      .star-counter {
+        padding: 3px 8px;
+        font-size: 0.8rem;
+      }
+
+      .back-curved-btn {
+        width: 38px;
+        height: 32px;
+      }
+
+      .home-screen {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-auto-rows: minmax(96px, auto);
+        gap: 6px;
+        padding: 6px 0;
+      }
+
+      .game-card {
+        padding: 6px;
+        min-height: 96px;
+        border-width: 3px;
+        border-radius: 14px;
+      }
+
+      .card-icon {
+        font-size: 1.65rem;
+      }
+
+      .card-title {
+        font-size: 0.78rem;
+      }
+
+      .card-concept {
+        display: none;
+      }
+
+      .game-screen {
+        margin-top: 4px;
+        padding: 6px 10px;
+        min-height: calc(100dvh - 54px);
+        border-radius: 16px;
+      }
+
+      .game-header {
+        padding-bottom: 4px;
+      }
+
+      .game-title-box h2 {
+        font-size: 0.95rem;
+      }
+
+      .instruction-banner {
+        margin: 4px 0;
+        padding: 4px 10px;
+        font-size: 0.88rem;
+      }
+
+      .speak-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+      }
+
+      .play-area {
+        min-height: 210px;
+        gap: 6px;
+      }
+
+      .shape-scatter-stage,
+      .size-scatter-stage,
+      .color-scatter-stage {
+        min-height: 220px;
+      }
+
+      .plate-zone {
+        height: 84px;
+        width: min(190px, 42vw);
+      }
+
+      .tower-arena {
+        flex-wrap: nowrap;
+        align-items: flex-end;
+        gap: 10px;
+      }
+
+      .tower-base-zone {
+        height: 175px;
+        width: min(190px, 44vw);
+      }
+
+      .blocks-pool {
+        width: min(190px, 44vw);
+        gap: 6px;
+      }
+
+      .category-zone {
+        min-height: 92px;
+        flex: 1 1 130px;
+      }
+
+      .pile-card {
+        min-height: 108px;
+        flex: 1 1 130px;
+      }
+    }
   </style>
 </head>
 <body>
